@@ -66,3 +66,7 @@ MIT, see [LICENSE](LICENSE). Fonts are under the SIL Open Font License (see `fon
 ## Author
 
 Made by [Elisa](https://egenesio.com). If you find it useful, you can [buy me a coffee on Ko-fi](https://ko-fi.com/egenesio).
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
